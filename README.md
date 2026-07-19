@@ -2,7 +2,7 @@
 
 🚀 A curated collection of production-ready Visual Studio Code snippets for modern software development, covering HTML, CSS, JavaScript, React, Node.js, Python, C, C++, Java, SQL, and more.
 
-A curated collection of **production-ready Visual Studio Code snippets** designed to accelerate modern software development.
+
 
 This repository provides reusable, maintainable, and industry-standard snippets for frontend, backend, full-stack, AI/ML, and systems programming.
 
