@@ -1,0 +1,17 @@
+{
+  "Hero Section": {
+    "prefix": "hero",
+    "body": [
+      "<section class=\"hero\">",
+      "\t<div class=\"hero-content\">",
+      "\t\t<h1>${1:Build Amazing Websites}</h1>",
+      "\t\t<p>${2:Create fast, modern, and responsive web applications with ease.}</p>",
+      "\t\t<a href=\"${3:#}\" class=\"btn\">${4:Get Started}</a>",
+      "\t</div>",
+      "</section>",
+      "",
+      "$0"
+    ],
+    "description": "Responsive Hero Section"
+  }
+}

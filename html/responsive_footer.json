@@ -1,0 +1,33 @@
+{
+  "Professional Footer": {
+    "prefix": "footer",
+    "body": [
+      "<footer class=\"footer\">",
+      "\t<div class=\"footer-container\">",
+      "\t\t<div class=\"footer-brand\">",
+      "\t\t\t<h2>${1:Brand Name}</h2>",
+      "\t\t\t<p>${2:Building modern web experiences.}</p>",
+      "\t\t</div>",
+      "",
+      "\t\t<nav class=\"footer-nav\">",
+      "\t\t\t<a href=\"#home\">Home</a>",
+      "\t\t\t<a href=\"#about\">About</a>",
+      "\t\t\t<a href=\"#services\">Services</a>",
+      "\t\t\t<a href=\"#contact\">Contact</a>",
+      "\t\t</nav>",
+      "",
+      "\t\t<div class=\"footer-social\">",
+      "\t\t\t<a href=\"${3:https://github.com}\">GitHub</a>",
+      "\t\t\t<a href=\"${4:https://linkedin.com}\">LinkedIn</a>",
+      "\t\t\t<a href=\"${5:https://twitter.com}\">Twitter</a>",
+      "\t\t</div>",
+      "\t</div>",
+      "",
+      "\t<p class=\"footer-copy\">&copy; ${CURRENT_YEAR} ${1:Brand Name}. All Rights Reserved.</p>",
+      "</footer>",
+      "",
+      "$0"
+    ],
+    "description": "Professional responsive footer"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "SEO Meta Tags": {
+    "prefix": "seo",
+    "body": [
+      "<meta charset=\"UTF-8\">",
+      "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+      "<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">",
+      "",
+      "<title>${1:Page Title}</title>",
+      "<meta name=\"description\" content=\"${2:Short description of the page}\">",
+      "<meta name=\"keywords\" content=\"${3:HTML, CSS, JavaScript}\">",
+      "<meta name=\"author\" content=\"${4:Your Name}\">",
+      "<meta name=\"robots\" content=\"index, follow\">",
+      "",
+      "<meta property=\"og:title\" content=\"${1:Page Title}\">",
+      "<meta property=\"og:description\" content=\"${2:Short description of the page}\">",
+      "<meta property=\"og:type\" content=\"website\">",
+      "<meta property=\"og:url\" content=\"${5:https://example.com}\">",
+      "<meta property=\"og:image\" content=\"${6:https://example.com/image.jpg}\">",
+      "",
+      "<meta name=\"twitter:card\" content=\"summary_large_image\">",
+      "<meta name=\"twitter:title\" content=\"${1:Page Title}\">",
+      "<meta name=\"twitter:description\" content=\"${2:Short description of the page}\">",
+      "<meta name=\"twitter:image\" content=\"${6:https://example.com/image.jpg}\">",
+      "",
+      "<meta name=\"theme-color\" content=\"#ffffff\">",
+      "<link rel=\"canonical\" href=\"${5:https://example.com}\">",
+      "<link rel=\"icon\" href=\"${7:favicon.ico}\" type=\"image/x-icon\">",
+      "$0"
+    ],
+    "description": "Production-ready SEO meta tags"
+  }
+}

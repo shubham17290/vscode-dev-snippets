@@ -1,0 +1,28 @@
+{
+  "Professional Contact Form": {
+    "prefix": "form",
+    "body": [
+      "<form action=\"${1:#}\" method=\"${2|GET,POST|}\" class=\"form\">",
+      "\t<div class=\"form-group\">",
+      "\t\t<label for=\"name\">Name</label>",
+      "\t\t<input type=\"text\" id=\"name\" name=\"name\" placeholder=\"Enter your name\" required>",
+      "\t</div>",
+      "",
+      "\t<div class=\"form-group\">",
+      "\t\t<label for=\"email\">Email</label>",
+      "\t\t<input type=\"email\" id=\"email\" name=\"email\" placeholder=\"Enter your email\" required>",
+      "\t</div>",
+      "",
+      "\t<div class=\"form-group\">",
+      "\t\t<label for=\"message\">Message</label>",
+      "\t\t<textarea id=\"message\" name=\"message\" rows=\"5\" placeholder=\"Write your message\" required></textarea>",
+      "\t</div>",
+      "",
+      "\t<button type=\"submit\">${3:Send Message}</button>",
+      "</form>",
+      "",
+      "$0"
+    ],
+    "description": "Professional responsive contact form"
+  }
+}

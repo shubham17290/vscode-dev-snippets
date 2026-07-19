@@ -1,0 +1,22 @@
+{
+  "Responsive Navbar": {
+    "prefix": "navbar",
+    "body": [
+      "<header>",
+      "\t<nav class=\"navbar\">",
+      "\t\t<a href=\"${1:index.html}\" class=\"logo\">${2:Logo}</a>",
+      "",
+      "\t\t<ul class=\"nav-links\">",
+      "\t\t\t<li><a href=\"#home\">Home</a></li>",
+      "\t\t\t<li><a href=\"#about\">About</a></li>",
+      "\t\t\t<li><a href=\"#services\">Services</a></li>",
+      "\t\t\t<li><a href=\"#contact\">Contact</a></li>",
+      "\t\t</ul>",
+      "\t</nav>",
+      "</header>",
+      "",
+      "$0"
+    ],
+    "description": "Responsive semantic HTML navbar"
+  }
+}

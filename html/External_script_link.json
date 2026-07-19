@@ -1,0 +1,15 @@
+{
+  "Professional Script Tag": {
+    "prefix": "script",
+    "body": [
+      "<script ${1|defer,async,type=\"module\",|} src=\"${2:script.js}\"></script>"
+    ],
+    "description": "Professional JavaScript Script Tag"
+  },
+
+  "JavaScript Script": {
+    "prefix": "scriptjs",
+    "body": ["<script src=\"${1:script.js}\"></script>"],
+    "description": "Insert JavaScript file"
+  }
+}

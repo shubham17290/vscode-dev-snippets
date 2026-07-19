@@ -1,0 +1,9 @@
+{
+  "Advanced CSS Link": {
+    "prefix": "css",
+    "body": [
+      "<link rel=\"stylesheet\" href=\"${1:style.css}\" media=\"${2:all}\">"
+    ],
+    "description": "Advanced CSS stylesheet link"
+  }
+}

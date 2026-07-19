@@ -1,0 +1,146 @@
+To use the
+1. html5 : just simply type --> html5 +Tab or html5 + enter
+
+
+2.📖 HTML Snippet #2 — SEO Boilerplate (seo)
+
+Purpose: Instantly generate a production-ready <head> section optimized for SEO and social media sharing.
+
+# way to use : seo+tab or seo+enter
+
+3.📖 HTML Snippet #3 — External CSS Link (linkcss)
+
+Purpose: Quickly insert a stylesheet link with editable file path.
+
+ #Way to use : css+Tab or css+enter
+
+
+4.📖 HTML Snippet #4 — Smart JavaScript Script Tag (scriptjs)
+
+# way to use : script+Tab or script+enter
+
+5.📖 HTML Snippet #5 — Responsive Navbar (navbar)
+⭐ Why this snippet?
+
+A navbar is used in 95%+ websites:
+
+Portfolio
+E-Commerce
+Dashboard
+Landing Page
+Blog
+Company Website
+Admin Panel
+
+#way to use : navbar+Tab or navbar+enter
+
+.📖 HTML Snippet #6 — Hero Section (hero)
+⭐ Why this snippet?
+
+The Hero Section is the first thing users see when they visit a website.
+
+It is used in:
+
+✅ Portfolio Websites
+✅ Company Websites
+✅ SaaS Products
+✅ Startups
+✅ E-commerce
+✅ Landing Pages
+✅ AI Products
+✅ Blogs
+
+Industry Usage: ⭐⭐⭐⭐⭐ (10/10)
+# way to use : hero+Tab or hero+ enter
+
+..📖 HTML Snippet #7 — Contact Form (form)
+⭐ Why this snippet?
+
+Every web developer creates forms.
+
+Used in:
+
+✅ Login
+✅ Signup
+✅ Contact Us
+✅ Registration
+✅ Feedback
+✅ Newsletter
+✅ Checkout
+✅ Profile Update
+
+Industry Usage: ⭐⭐⭐⭐⭐ (10/10)
+# way to use : form+Tab or form+enter
+
+..📖 HTML Snippet #8 — Card Component (card)
+⭐ Industry Usage
+
+★★★★★ (10/10)
+
+Used in
+
+✅ Product Cards
+✅ Blog Cards
+✅ User Cards
+✅ Team Members
+✅ Pricing Cards
+✅ Course Cards
+✅ Dashboard Widgets
+✅ AI Projects
+#way to use : card + Tab or Card+ enter
+
+.. 📖 HTML Snippet #9 — Professional Responsive Table (table)
+⭐ Why?
+
+Har software company mein tables banti hain.
+
+Used in:
+
+✅ Admin Dashboard
+✅ Student Management
+✅ Employee Portal
+✅ Banking System
+✅ CRM
+✅ ERP
+✅ Analytics Dashboard
+✅ Inventory Management
+✅ Hospital Management
+
+Industry Usage: ⭐⭐⭐⭐⭐
+
+# way to use : table+Tab or table+Enter
+
+..📖 HTML Snippet #10 — Professional Footer (footer)
+⭐ Industry Usage
+
+★★★★★ (10/10)
+
+Used in
+
+✅ Portfolio
+✅ E-Commerce
+✅ SaaS
+✅ Blogs
+✅ Company Websites
+✅ Dashboards
+✅ Landing Pages
+✅ Documentation Sites
+# way to use : footer+tab or footer+Enter
+
+
+.. layout of any full stack web projects:
+Website
+│
+├── Header
+│      └── Navbar
+│
+├── Main
+│      ├── Hero
+│      ├── About
+│      ├── Services
+│      └── Contact Form
+│
+└── Footer
+# way to use ; layout+Tab or layout+Enter
+
+

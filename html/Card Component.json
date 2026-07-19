@@ -1,0 +1,19 @@
+{
+  "Responsive Card": {
+    "prefix": "card",
+    "body": [
+      "<article class=\"card\">",
+      "\t<img src=\"${1:images/image.jpg}\" alt=\"${2:Card Image}\" class=\"card-image\">",
+      "",
+      "\t<div class=\"card-content\">",
+      "\t\t<h2 class=\"card-title\">${3:Card Title}</h2>",
+      "\t\t<p class=\"card-description\">${4:Write your description here...}</p>",
+      "\t\t<a href=\"${5:#}\" class=\"btn\">${6:Learn More}</a>",
+      "\t</div>",
+      "</article>",
+      "",
+      "$0"
+    ],
+    "description": "Responsive reusable card component"
+  }
+}
