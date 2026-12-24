@@ -1,0 +1,37 @@
+{
+  "bugs": {
+    "url": "https://github.com/shubham17290/vscode-dev-snippets/issues"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "contributes": {
+    "snippets": [
+      {
+        "language": "html",
+        "path": "./snippets/html.json"
+      }
+    ]
+  },
+  "description": "12 production-ready HTML snippets for VS Code \u2014 boilerplate, SEO meta tags, navbar, hero, card, form, table, footer and more.",
+  "displayName": "VS Code Dev Snippets",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "homepage": "https://github.com/shubham17290/vscode-dev-snippets#readme",
+  "keywords": [
+    "snippets",
+    "html",
+    "boilerplate",
+    "productivity",
+    "web development"
+  ],
+  "license": "MIT",
+  "name": "vscode-dev-snippets",
+  "publisher": "shubham17290",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shubham17290/vscode-dev-snippets.git"
+  },
+  "version": "0.1.0"
+}

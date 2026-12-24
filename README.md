@@ -1,205 +1,106 @@
-# 🚀 VS Code Dev Snippets
+# VS Code Dev Snippets
 
-🚀 A curated collection of production-ready Visual Studio Code snippets for modern software development, covering HTML, CSS, JavaScript, React, Node.js, Python, C, C++, Java, SQL, and more.
+12 production-ready **HTML snippets** for Visual Studio Code — boilerplate,
+SEO meta tags, navbar, hero section, card, contact form, table, footer and
+more. Type the prefix in an HTML file, press `Tab`, and fill in the
+placeholders.
 
+> Scope today: **HTML only.** CSS/JavaScript collections are on the roadmap,
+> one language at a time — they don't exist yet, so this README doesn't
+> pretend they do.
 
+## Snippets
 
-This repository provides reusable, maintainable, and industry-standard snippets for frontend, backend, full-stack, AI/ML, and systems programming.
+| Prefix | Snippet | Description |
+|---|---|---|
+| `html5` | HTML5 Boilerplate | Complete HTML5 boilerplate |
+| `seo` | SEO Meta Tags | Production-ready SEO meta tags |
+| `layout` | Complete Website Layout | Complete responsive website layout |
+| `navbar` | Responsive Navbar | Responsive semantic HTML navbar |
+| `hero` | Hero Section | Responsive hero section |
+| `card` | Responsive Card | Responsive reusable card component |
+| `form` | Professional Contact Form | Professional responsive contact form |
+| `table` | Responsive Table | Professional responsive HTML table |
+| `footer` | Professional Footer | Professional responsive footer |
+| `css` | Advanced CSS Link | Advanced CSS stylesheet link |
+| `script` | Professional Script Tag | Professional JavaScript script tag |
+| `scriptjs` | JavaScript Script | Insert JavaScript file |
 
----
+Snippets use tabstops and placeholders throughout, choice placeholders where
+options exist (form method GET/POST, script defer/async/module), and
+`${CURRENT_YEAR}` in the footer/layout.
 
-## 📦 Supported Technologies
+## Install
 
-### Frontend
+This extension is **not on the VS Code Marketplace yet**. Two ways to use it
+today:
 
-* HTML5
-* CSS3
-* JavaScript (ES6+)
-* TypeScript
-* React
-* Next.js
+### Option A — user snippets (quickest)
 
-### Backend
+```bash
+git clone https://github.com/shubham17290/vscode-dev-snippets.git
+```
 
-* Node.js
-* Express.js
-* Python
-* Flask
-* Django
-* FastAPI
+1. In VS Code, open the Command Palette (`Ctrl+Shift+P` / `Cmd+Shift+P`) and
+   run **Snippets: Configure User Snippets**, then choose **html**.
+2. Paste the contents of `snippets/html.json` from the cloned repo into the
+   `html.json` file that opens. If you already have HTML user snippets,
+   merge the entries into your existing object instead of replacing it.
+3. Save, open any `.html` file, type a prefix like `html5` and press `Tab`.
 
-### Databases
+### Option B — run/package as an extension
 
-* MongoDB
-* MySQL
-* PostgreSQL
-* SQL
+```bash
+git clone https://github.com/shubham17290/vscode-dev-snippets.git
+cd vscode-dev-snippets
+code .
+```
 
-### Programming Languages
+- Press `F5` to launch an Extension Development Host with the snippets
+  loaded, or
+- package a `.vsix` and install it:
 
-* C
-* C++
-* Java
-* Python
+```bash
+npm install -g @vscode/vsce
+vsce package
+code --install-extension vscode-dev-snippets-0.1.0.vsix
+```
 
-### DevOps & Tools
+## Repository structure
 
-* Git
-* Docker
-* Kubernetes
-
----
-
-## 📁 Repository Structure
-
-```text
+```
 vscode-dev-snippets/
-│
-├── html/
-│   ├── html.json
-│   └── README.md
-│
-├── css/
-│   ├── css.json
-│   └── README.md
-│
-├── javascript/
-│   ├── javascript.json
-│   └── README.md
-│
-├── typescript/
-├── react/
-├── nextjs/
-├── nodejs/
-├── express/
-├── mongodb/
-├── sql/
-├── python/
-├── c/
-├── cpp/
-├── java/
-├── git/
-├── docker/
-├── kubernetes/
-│
-├── LICENSE
+├── package.json                  # Extension manifest (contributes.snippets)
+├── snippets/
+│   └── html.json                 # All 12 HTML snippets
+├── scripts/
+│   └── validate_snippets.py      # Snippet validation (run before PRs)
+├── .github/
+│   ├── ISSUE_TEMPLATE/           # Bug report + snippet request
+│   └── PULL_REQUEST_TEMPLATE.md
+├── .vscodeignore
+├── CHANGELOG.md
+├── CONTRIBUTING.md
+├── LICENSE                       # MIT
 └── README.md
 ```
 
----
-
-## ✨ Features
-
-* Production-ready snippets
-* Semantic and clean code
-* Reusable templates
-* Consistent formatting
-* Intelligent tab stops
-* Placeholder support
-* Choice placeholders
-* Built-in VS Code variables
-* Developer-friendly naming
-* Easy customization
-* Optimized for rapid development
-
----
-
-## 🛠 Installation
-
-1. Clone the repository
+## Validate
 
 ```bash
-git clone https://github.com/<your-username>/vscode-dev-snippets.git
+python3 scripts/validate_snippets.py
 ```
 
-2. Open Visual Studio Code.
+Checks that `package.json` parses, every contributed snippet path exists,
+each snippet file is valid JSON with `prefix`/`body`/`description`, and no
+prefix is duplicated.
 
-3. Press **Ctrl + Shift + P**
+## Contributing
 
-4. Select **Configure User Snippets**
+New snippets and fixes are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
+Please keep prefixes short and descriptive, and run the validator before
+opening a PR.
 
-5. Open the language-specific snippet file (e.g., `html.json`, `javascript.json`, etc.).
+## License
 
-6. Copy the desired snippets into your VS Code snippets file.
-
----
-
-## 🚀 Usage
-
-Type the snippet prefix and press **Tab**.
-
-Example
-
-```text
-navbar
-```
-
-↓
-
-```html
-<header>
-    <nav class="navbar">
-        ...
-    </nav>
-</header>
-```
-
----
-
-## 📚 Available Snippet Collections
-
-| Language   | Status |
-| ---------- | :----: |
-| HTML       |    ✅   |
-| CSS        |   🚧   |
-| JavaScript |   🚧   |
-| TypeScript |   🚧   |
-| React      |   🚧   |
-| Next.js    |   🚧   |
-| Node.js    |   🚧   |
-| Express.js |   🚧   |
-| MongoDB    |   🚧   |
-| SQL        |   🚧   |
-| Python     |   🚧   |
-| C          |   🚧   |
-| C++        |   🚧   |
-| Java       |   🚧   |
-| Git        |   🚧   |
-| Docker     |   🚧   |
-| Kubernetes |   🚧   |
-
-> **Legend**
->
-> * ✅ Available
-> * 🚧 In Progress
-
----
-
-## 🎯 Goals
-
-* Reduce repetitive typing
-* Improve development speed
-* Maintain clean and consistent code
-* Follow modern development practices
-* Build a reusable snippet library for everyday development
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome.
-
-If you have ideas for improving existing snippets or adding new ones, feel free to open an issue or submit a pull request.
-
----
-
-## 📄 License
-
-This project is licensed under the **MIT License**.
-
----
-
-## ⭐ Support
-
-If you find this repository useful, consider giving it a **⭐ Star** on GitHub.
-It helps others discover the project and motivates future improvements.
+[MIT](LICENSE) © 2026 Shubham Maurya
